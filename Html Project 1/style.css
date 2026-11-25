@@ -1,0 +1,33 @@
+h1 {
+  color: royalblue;
+  font: sans-serif;
+}
+
+p {
+  color: rgb(115, 160, 47);
+  font: small;
+}
+/* SELECTORS - What HTML do we want to target 
+    ---- Types of Selectors -----
+    * Type Selector - used to select HTML elements by element name
+    * Class Selector - used to select an HTML element by its class value
+    * Id Selector - used to select an HTML element associated with a specific ID value
+*/
+.section-title {
+  background-color: rgb(104, 147, 163);
+  margin-bottom: 10px;
+  padding: 0px 0px;
+  border: 5px;
+}
+
+#nav li {
+  display: inline;
+  margin-right: 1.5rem; /* Adds space between each link */
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+}
+
+#project {
+  background-color: slategray;
+  border-radius: 20px;
+}

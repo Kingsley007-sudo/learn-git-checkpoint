@@ -1,0 +1,25 @@
+div p {
+  border: 10px dashed red;
+  margin: 20px;
+  color: blue;
+  font-family: Helvetica neue, roboto;
+}
+
+
+/* unvisited link 
+a:link {
+  color: tomato;
+}
+
+a:visited {
+  color: tomato;
+}
+
+div:hover {
+  color: tomato;
+}
+
+a:active {
+  color: #0000ff;
+}
+*/
