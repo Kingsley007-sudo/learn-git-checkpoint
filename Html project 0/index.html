@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Travel Agency</title>
+</head>
+
+<body>
+
+    <header>
+        <a href="#">Travell and Tours</a>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#Destinations">Destinations</a></li>
+                <li><a href="#Packages">Packages</a></li>
+                <li><a href="#About">About Us</a></li>
+                <li><a href="#Contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero & Booking Search -->
+        <section aria-labelledby="hero-heading">
+            <h1 id="hero-heading">Find Your Next Adventure</h1>
+            <form action="/search" method="get">
+                <label for="destination">Where to?</label>
+                <input type="text" id="destination" name="destination" required>
+                <button type="submit">Search Trips</button>
+            </form>
+        </section>
+
+        <section id="Home">
+            <article>
+                <h1>Explore the World with Us</h1>
+                <figure>
+                    <img src=".\image\travel_the_world.jpeg" alt="Travel the world">
+                    <figcaption>
+                        <p>Travel with us, experience the world, discover new cultures, enjoy every moment, meet new
+                            people and
+                            make friends</p>
+                    </figcaption>
+                </figure>
+                <button type="button">Explore Destinations</button>
+            </article>
+        </section>
+
+        <section id="Destinations">
+            <h2>Destinations</h2>
+            <article>
+                <figure>
+                    <img src=".\image\eiffel_tower.png" alt="Eiffel Tower">
+                    <figcaption><span>Paris, France</span></figcaption>
+                </figure>
+
+                <p>Paris, France's capital, is a major European city and a global center for art, fashion,
+                    gastronomy and culture. Its 19th-century cityscape is crisscrossed by wide boulevards and
+                    the River Seine</p>
+            </article>
+
+            <article>
+                <figure>
+                    <img src=".\image\burj_khalifa.png" alt="Burj Khalifa">
+                    <figcaption><span>Dubai, UAE</span></figcaption>
+                </figure>
+                <p>Dubai is a city and emirate in the United Arab Emirates known for luxury shopping,
+                    ultramodern architecture and a lively nightlife scene. Burj Khalifa, an 830m-tall tower,
+                    dominates the skyscraper-filled skyline.</p>
+            </article>
+
+            <article>
+                <figure>
+                    <img src=".\image\cape_town.png" alt="Cape Town"><br>
+                    <figcaption><span>Cape Town, South Africa</span></figcaption>
+                </figure>
+                <p>Cape Town is a port city on South Africa's southwest coast, on a peninsula beneath the
+                    imposing Table Mountain.</p>
+            </article>
+
+        </section>
+
+        <section id="Packages">
+            <h2>Travel Packages</h2>
+            <article>
+                <ul>
+                    <li>
+                        <h3>Weekend Getaway</h3>
+                        <p>Get away for with your friends or colleagues and a guided city tour.</p>
+                        <span>Price: 10,000</span>
+                    </li>
+                    <li>
+                        <h3>Family Vacation</h3>
+                        <p>Thinking about why to spend time with your family ? thinkless, we have a family package with
+                            kids
+                            activities, tour guides and evening events.</p>
+                        <span>Price: 10,000</span>
+                    </li>
+                    <li>
+                        <h3>Adventure Package</h3>
+                        <p>We also have exciting Adventures activities like hicking, horse riding, sky diving, skatting
+                            and
+                            many more.</p>
+                        <span>Price: 10,000</span>
+                    </li>
+                </ul>
+            </article>
+
+        </section>
+
+        <section id="About">
+            <article>
+                <h3>About Us</h3>
+                <p><b>At Travell and Tours</b>, we believe that the best journeys are the ones designed around you.
+                    Whether you
+                    are dreaming of a relaxing coastal escape, a cultural city break, or a once-in-a-lifetime adventure,
+                    our mission is to turn your travel ideas into seamless, unforgettable experiences.
+                    Planning a trip should be exciting, not overwhelming. From finding the right flights and hand-picked
+                    accommodations to curating local tours and handling every last logistical detail, our team takes the
+                    stress out of travel planning. We combine insider knowledge, trusted global partnerships, and a
+                    passion for exploration to craft itineraries tailored to your interests, timeline, and budget.</p>
+            </article>
+        </section>
+
+        <section id="Contact">
+
+            <article>
+                <h3>Contact</h3>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Your Details</legend>
+                        <p>
+                            <label>Full name:</label>
+                            <input type="text" name="fullname" />
+                        </p>
+
+                        <p>
+                            <label>Email Address:</label>
+                            <input type="email" name="email" />
+                        </p>
+
+                        <p>
+                            <label>Destination of Interest:</label>
+                            <input type="text" name="destination" />
+                        </p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Your Message</legend>
+
+                        <p>
+                            <label>Message:</label>
+                            <textarea name="message" rows="5" cols="40"></textarea>
+                        </p>
+                    </fieldset>
+                    <!-- This button will submit the form, causing the page to redirect -->
+                    <button type="submit">Submit</button>
+                </form>
+
+            </article>
+        </section>
+
+        <!-- Sidebar / Promotional Info -->
+        <aside>
+            <h3>Travel Tip</h3>
+            <p>Book 90 days in advance to save up to 15% on European rail passes.</p>
+        </aside>
+
+    </main>
+
+
+
+    <footer>
+        <p>&copy; 2026 Travell and Tours. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+            <ul>
+                <li><a href="#Home">Back to top</a></li>
+                <li><a href="#Destinations">Destinations</a></li>
+                <li><a href="#Packages">Packages</a></li>
+            </ul>
+    </footer>
+
+</body>
+
+</html>

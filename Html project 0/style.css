@@ -1,0 +1,489 @@
+/* =========================================
+   1. VARIABLES & GLOBAL RESET
+========================================= */
+:root {
+  --primary-color: #e8f5f3; /* Pale Mint Teal */
+  --teal-dark: #0d3b36;     /* Deep Forest Teal (Headings) */
+  --teal-main: #0f766e;     /* Primary Brand Teal (Buttons & Accents) */
+  --teal-hover: #0d5e58;    /* Darker Teal (Hover State) */
+  --accent-color: #ee9b00;  /* Warm Sunset Gold */
+  --text-dark: #132a27;     /* Dark Slate Teal */
+  --text-muted: #2c4c48;    /* Soft Teal Gray */
+  --radius: 16px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--primary-color);
+  font-family: system-ui, -apple-system, sans-serif;
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* =========================================
+   2. HEADER & STICKY NAVIGATION
+========================================= */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: var(--primary-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(13, 59, 54, 0.08);
+}
+
+header a {
+  text-decoration: none;
+  color: var(--teal-dark);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: var(--teal-main);
+}
+
+/* =========================================
+   3. HERO BANNER (First Section in Main)
+========================================= */
+main > section:first-of-type {
+  background: linear-gradient(rgba(13, 59, 54, 0.55), rgba(13, 59, 54, 0.55)),
+              url('./image/hero-beach.png') center/cover no-repeat;
+  color: #ffffff;
+  text-align: center;
+  padding: 6rem 1.5rem;
+}
+
+main > section:first-of-type h1 {
+  font-size: 2.75rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+main > section:first-of-type input {
+  padding: 0.85rem 1.25rem;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  width: 260px;
+  max-width: 100%;
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+  outline: none;
+}
+
+main > section:first-of-type button {
+  padding: 0.85rem 1.75rem;
+  background-color: var(--accent-color);
+  color: var(--text-dark);
+  font-weight: 700;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.15s, filter 0.2s;
+}
+
+main > section:first-of-type button:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   4. HOME SECTION
+========================================= */
+#Home {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#Home h1,
+#Home h2 {
+  font-size: 38px;
+  color: var(--teal-dark);
+  margin-bottom: 24px;
+}
+
+#Home figure {
+  margin-bottom: 30px;
+}
+
+#Home img {
+  width: 100%;
+  max-width: 750px;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 25px rgba(13, 59, 54, 0.15);
+  margin-bottom: 18px;
+}
+
+#Home figcaption p {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 18px;
+  color: var(--text-muted);
+}
+
+#Home button {
+  background-color: var(--teal-main);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#Home button:hover {
+  background-color: var(--teal-hover);
+}
+
+/* =========================================
+   5. DESTINATIONS SECTION (4-Card Grid)
+========================================= */
+#Destinations {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+#Destinations h2 {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 34px;
+  color: var(--teal-dark);
+  margin-bottom: 16px;
+}
+
+#Destinations article {
+  background-color: #ffffff;
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(13, 59, 54, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+#Destinations img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+#Destinations figcaption span {
+  display: block;
+  font-size: 19px;
+  font-weight: bold;
+  color: var(--teal-dark);
+  margin-bottom: 10px;
+}
+
+#Destinations p {
+  font-size: 15px;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+#Destinations article > span {
+  margin-top: auto;
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: var(--teal-main);
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 8px;
+  align-self: flex-start;
+}
+
+/* =========================================
+   6. TRAVEL PACKAGES SECTION
+========================================= */
+#Packages {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+#Packages h2 {
+  text-align: center;
+  font-size: 34px;
+  color: var(--teal-dark);
+  margin-bottom: 32px;
+}
+
+#Packages ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+#Packages li {
+  background-color: #ffffff;
+  border-top: 5px solid var(--teal-main);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  box-shadow: 0 8px 20px rgba(13, 59, 54, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+#Packages h3 {
+  font-size: 22px;
+  color: var(--teal-dark);
+  margin-bottom: 12px;
+}
+
+#Packages p {
+  font-size: 15px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+#Packages span {
+  margin-top: auto;
+  display: inline-block;
+  background-color: var(--teal-main);
+  color: #ffffff;
+  font-weight: bold;
+  padding: 10px 16px;
+  border-radius: 8px;
+  align-self: flex-start;
+}
+
+/* =========================================
+   7. ABOUT US SECTION
+========================================= */
+#About {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+#About article {
+  background-color: #ffffff;
+  border-left: 6px solid var(--teal-main);
+  border-radius: var(--radius);
+  padding: 40px 36px;
+  box-shadow: 0 8px 20px rgba(13, 59, 54, 0.08);
+}
+
+#About h3 {
+  font-size: 30px;
+  color: var(--teal-dark);
+  margin-bottom: 16px;
+}
+
+#About p {
+  font-size: 17px;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+#About b {
+  color: var(--teal-main);
+}
+
+/* =========================================
+   8. CONTACT FORM SECTION
+========================================= */
+#Contact {
+  padding: 4rem 1.5rem;
+}
+
+#Contact article {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgba(13, 59, 54, 0.08);
+}
+
+#Contact h3 {
+  font-size: 1.75rem;
+  margin: 0 0 1.5rem;
+  color: var(--teal-dark);
+}
+
+#Contact fieldset {
+  border: 1px solid #d1e5e2;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin: 0 0 1.5rem;
+  background-color: #f8fcfb;
+}
+
+#Contact legend {
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--teal-main);
+  padding: 0 0.5rem;
+}
+
+#Contact form p {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin: 0 0 1.15rem;
+}
+
+#Contact form p:last-child {
+  margin-bottom: 0;
+}
+
+#Contact label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+#Contact input[type="text"],
+#Contact input[type="email"],
+#Contact textarea {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #bfd8d4;
+  border-radius: 8px;
+  background-color: #ffffff;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--text-dark);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#Contact textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+#Contact input:focus,
+#Contact textarea:focus {
+  outline: none;
+  border-color: var(--teal-main);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+#Contact button[type="submit"] {
+  width: 100%;
+  padding: 0.9rem 1.5rem;
+  background-color: var(--teal-main);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+#Contact button[type="submit"]:hover {
+  background-color: var(--teal-hover);
+}
+
+#Contact button[type="submit"]:active {
+  transform: scale(0.99);
+}
+
+/* =========================================
+   9. TRAVEL TIP ASIDE & FOOTER
+========================================= */
+aside {
+  max-width: 900px;
+  margin: 1rem auto 0;
+  background-color: #ffffff;
+  border-left: 5px solid var(--accent-color);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(13, 59, 54, 0.06);
+}
+
+footer {
+  background: var(--teal-dark);
+  color: #ffffff;
+  text-align: center;
+  padding: 3rem 1.5rem;
+  margin-top: 4rem;
+}
+
+footer address {
+  font-style: normal;
+  margin-bottom: 1rem;
+}
+
+footer a {
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   10. MOBILE RESPONSIVENESS
+========================================= */
+@media (max-width: 650px) {
+  header {
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  main > section:first-of-type h1 {
+    font-size: 2rem;
+  }
+
+  #Contact article {
+    padding: 1.5rem;
+  }
+
+  #Contact fieldset {
+    padding: 1.15rem;
+  }
+}

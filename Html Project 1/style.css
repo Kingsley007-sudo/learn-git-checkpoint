@@ -1,33 +1,173 @@
-h1 {
-  color: royalblue;
-  font: sans-serif;
-}
-
-p {
-  color: rgb(115, 160, 47);
-  font: small;
-}
 /* SELECTORS - What HTML do we want to target 
     ---- Types of Selectors -----
     * Type Selector - used to select HTML elements by element name
     * Class Selector - used to select an HTML element by its class value
     * Id Selector - used to select an HTML element associated with a specific ID value
+    
+    Every CSS rule has three pieces:
+    selector {     <- WHAT part of the page do we want to style?
+    property:value <- WHAT about that part do i want to change: WHAT am i changing it to
+              }
+
+
+
+    */
+/* The entire page (Body)
+Everything in the page sits insode the <body> Element. 
+So styling this element sets a default look for the whole page
 */
-.section-title {
-  background-color: rgb(104, 147, 163);
-  margin-bottom: 10px;
-  padding: 0px 0px;
-  border: 5px;
+body {
+  font-family: Arial, sans-serif;
+  background-color: beige;
+  line-height: 1.6;
+  margin: 2;
+  color: #222222;
 }
 
-#nav li {
-  display: inline;
-  margin-right: 1.5rem; /* Adds space between each link */
-  font-family: 'Roboto', sans-serif;
-  font-weight: 700;
+/* Heading and Paragraphs*/
+h1,
+h2,
+h3 {
+  font-family: Georgia, Times, serif;
+  color: #194b50;
 }
 
-#project {
-  background-color: slategray;
-  border-radius: 20px;
+h1 {
+  font-size: 40px;
+}
+h2 {
+  font-size: 30px;
+}
+h3 {
+  font-size: 22px;
+}
+p {
+  font-size: 18px;
+}
+
+/* LINKS
+:hover means "While a users mouse is over the link" <- what should happen
+*/
+a {
+  color: #1c6369;
+}
+
+a:hover {
+  color: #9d1d1d;
+  font-size: 20px;
+}
+
+article {
+  background-color: white;
+  padding: 20px;
+  border: 3px solid #194b50;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+/* THE NAVBAR */
+header {
+  background-color: #081608;
+}
+
+/* header a means the link element inside of the header element */
+header a {
+  color: beige;
+  text-decoration: none;
+}
+
+header a:hover {
+  color: #4aceda;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* THE TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: beige;
+}
+
+td {
+  border: 5px solid #194b50;
+  padding: 5px;
+  text-align: left;
+}
+th {
+  background-color: #194b50;
+  border: 3px solid #194b50;
+  padding: 3px;
+  text-align: left;
+  color: beige;
+}
+
+/* THE FORM */
+fieldset {
+  background-color: white;
+  border: 1px solid #194b50;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+input[type="text"] input[type="email"] select,
+textarea {
+  width: 80%;
+  padding: 10px;
+  border: 1px solid #194b50;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+button {
+  background-color: #194b50;
+  color: beige;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #9d1d1d;
+}
+
+/* THE FOOTER */
+footer {
+  background-color: #081608;
+  color: beige;
+  padding: 20px;
+}
+
+footer nav {
+  color: beige;
+  list-style: none;
+}
+
+footer a {
+  color: beige;
+  text-decoration: none;
 }
