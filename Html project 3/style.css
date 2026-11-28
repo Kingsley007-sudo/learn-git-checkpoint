@@ -172,12 +172,12 @@ main > section:first-of-type button:hover {
    5. DESTINATIONS SECTION (4-Card Grid)
 ========================================= */
 #Destinations {
-  max-width: 1150px;
+  max-width: 1110px;
   margin: 0 auto;
   padding: 60px 20px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
 }
 
 #Destinations h2 {

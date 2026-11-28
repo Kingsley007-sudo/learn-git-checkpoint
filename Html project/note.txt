@@ -1,0 +1,72 @@
+Tips for CSS: Look for similar page and check how they designed their css.
+Typescale.com --> to test for scale.
+
+#####################Styling and Spacing##########################
+Text align --> Has 4 values i.e left, right, center and justify.
+    you can use center, but left-align for blocks of text.
+
+Line Height -> uniteless, pixels, percentages and ems
+    Headings should be < 1.5 and regular text 1.5 - 2, to improve readability.
+
+Letter-Spacing Guidance--> Sets the horizontal space between characters. unit is px.
+     apply a small negative px value to headings to imporve readability. e.g set -ve value.
+
+Font-Weight Guidance --> Headings should be between 500 - 900 and other text 300 - 400
+
+ differenciate between block and inline element.
+ you can align texts in block elements, but not on inline elements.
+
+ #####################Text Sizing##########################
+
+ Font-Size --> Sets the size of the text
+    Absolute units: Size is fixed and does not change in relation to parent elements 
+        i.e px, pt, in cm and mm. px is commonly used.
+    Relative units: Size is based on the size of a parent element 
+    and adjusts proportionally to changes in the parent element
+        i.e %, em, rem, vh and vw.
+
+Pixels: A single point of light on a digital display.
+        A CSS pixel has a length of 1/96 inch (0.0104 inch), therefore a pixel is small.
+Font-size Guidance: Regular text should be 16px - 32px and headings can be > 60px.
+        Use a type scale which provides a structured hierarchy of font sizes to create a visual consistency and limits choices.
+     Type Scale
+       base scale: 16px, then multiply by 1.2
+        --> h1: 62px, h2: 48px, h3: 40px, p:20px, txt: 16px
+
+ #####################Font Family##########################        
+
+Typefaces --> characters with consistent visual characteristics. They are organised into groups.
+
+Text: Serif: Extra details on the end of strokes (Times) -> A classic feel used by brands to communicate luxury and readability. (used by non tech for marketing)
+      Sans-Serif: Straight ends and much cleaner (Arial) -> A modern and clean feel used by brands to communicate simplicity and clarity ( used mostly be tech companies.)
+      Monospace: Letters are the same width (courier new) -> A Technical feel used by brands to communicate accuracy and precision.
+      Cursive: Joining strokes or mimic handwriting (Comic sans ms) -> A personal feel used to connect with people on a more emotional level. (for blogs, weddings and party)
+      Display: attention Grabbing or artistic -> used by brands to communicate playfulness, rule breaking.
+
+Font-Family: Sets a prioritised list of font names (typeface) or Font cetegories.
+        i.e Tahoma (first choice), sans-serif (fall-back) -> you have a fall back incase it does not exist on browser or OS.
+Font Guidance -> To play it safe pick a popular sans-serif font
+              other fonts are, Roboto, Open SANS, Montserrant. Do not use more than 2 fonts on the entire page.
+Google Fonts: Fonts are available online and do not rely on the fonts installed on an individual user's device.
+            google fonts are very easy to add to your project ( they can be embedded to html or css)
+            1. Find the font you like
+            2. Embed Font with a link Tag in Html
+            3. Add the font to CSS.
+
+ #####################Colors##########################
+
+ CSS includes 147 named Colors that the browser recorgnises. 
+ e.g Red, Blue, Green, Black, White, Khaki etc. However, they should not be used by name.
+ use the Hex Code or RGB Code.
+
+ Color Systems: A structured method for creating different colors using a set of primary colors and rules for mixing them.
+    Subtractive color system: this is commonly used in printing and painting.
+        Starts with White and apply colored pigments that absorb light.
+    Additive color system: Commonly used in electronic display.
+        Starts with black and emit light at different intensities.
+Pixels in res. to color: A pixel is made of red, green and blue (RGB) lights with adjustable intensities.
+    RGB: 0-255 --> 256 color possibilities.
+    
+
+
+
