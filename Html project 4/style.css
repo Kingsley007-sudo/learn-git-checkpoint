@@ -1,0 +1,404 @@
+/* =========================================================
+   SOLAR STAR – STYLESHEET
+   Approach: MOBILE-FIRST
+   - The styles at the top are for small screens (phones).
+   - The media queries at the bottom ADD changes for bigger
+     screens: tablet (600px and wider) and desktop (992px and wider).
+   ========================================================= */
+
+
+/* =========================================================
+   1. VARIABLES – the colours and values used everywhere
+   Change one value here and the whole page updates.
+   ========================================================= */
+:root {
+    --navy: #0f2a44;          /* dark blue: header, footer, headings */
+    --sun: #f5a623;           /* solar yellow/orange: buttons, accents */
+    --sun-dark: #d98c0a;      /* darker version for button hover */
+    --text: #1f2933;          /* normal text */
+    --muted: #5f6b7a;         /* lighter grey text */
+    --bg-soft: #f4f7fa;       /* light background for some sections */
+    --white: #ffffff;
+
+    --radius: 12px;                                 /* rounded corners */
+    --shadow: 0 4px 14px rgba(0, 0, 0, 0.08);       /* soft shadow */
+    --shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================================================
+   2. RESET & BASE STYLES
+   ========================================================= */
+
+/* border-box: the width of an element INCLUDES its padding and border.
+   Without this, padding makes elements wider than you expect. */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Smooth scrolling when you click a menu link like #Products */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* Images never get wider than their container */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Remove bullets from all lists (we use lists for menus) */
+ul {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   3. BUTTONS (class="btn")
+   ========================================================= */
+.btn {
+    display: inline-block;
+    background: var(--sun);
+    color: var(--navy);
+    font-weight: 700;
+    padding: 0.7rem 1.6rem;
+    border: none;
+    border-radius: 50px;          /* pill shape */
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.2s, transform 0.2s;   /* animates the hover */
+}
+
+.btn:hover {
+    background: var(--sun-dark);
+    transform: translateY(-2px);  /* moves up a little */
+}
+
+
+/* =========================================================
+   4. SITE HEADER & NAVIGATION
+   NOTE: we use the class .site-header, NOT the selector "header",
+   because the Products section also contains a <header> tag.
+   ========================================================= */
+.site-header {
+    position: sticky;   /* stays at the top when you scroll */
+    top: 0;
+    z-index: 10;        /* stays on top of the other content */
+    background: var(--navy);
+    color: var(--white);
+
+    /* Flexbox on mobile: logo and menu stacked and centred */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 5%;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--sun);
+}
+
+/* Menu links side by side, wrapping if there's no space */
+.site-header nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
+}
+
+.site-header nav a {
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.site-header nav a:hover {
+    color: var(--sun);
+}
+
+
+/* =========================================================
+   5. HERO SECTION (#Home)
+   ========================================================= */
+#Home {
+    /* dark blue gradient background */
+    background: linear-gradient(135deg, var(--navy) 0%, #1d4e7a 100%);
+    color: var(--white);
+    text-align: center;
+    padding: 4rem 5%;
+}
+
+#Home h1 {
+    /* clamp(min, ideal, max): text grows with the screen width */
+    font-size: clamp(2rem, 7vw, 3.5rem);
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+#Home p {
+    max-width: 550px;
+    margin: 0 auto 2rem;   /* "auto" left/right centres the paragraph */
+    color: #d6e2ee;
+}
+
+
+/* =========================================================
+   6. PRODUCTS SECTION (#Products)
+   The section is a GRID. Every <article> is one product card.
+   ========================================================= */
+#Products {
+    display: grid;
+    grid-template-columns: 1fr;   /* mobile: 1 card per row */
+    gap: 1.5rem;
+    padding: 4rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;               /* centres the section on wide screens */
+}
+
+/* The section's <header> (the "Featured Products" title)
+   spans ALL columns, from the first line (1) to the last (-1) */
+#Products header {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+#Products h2 {
+    font-size: 2rem;
+    color: var(--navy);
+}
+
+/* ----- Product card ----- */
+#Products article {
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;   /* cuts the image corners to the rounded shape */
+
+    /* Flexbox column: image, text, then button at the bottom */
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+/* Card lifts up when you hover over it */
+#Products article:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-hover);
+}
+
+#Products img {
+    width: 100%;
+    aspect-ratio: 4 / 3;    /* all images get the same shape */
+    object-fit: cover;      /* fills the shape without stretching */
+}
+
+/* Product name */
+#Products figcaption {
+    padding: 1rem 1.25rem 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+/* Product description */
+#Products article p {
+    padding: 0.4rem 1.25rem 1rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+    flex-grow: 1;   /* takes up spare space, so all buttons line up at the bottom */
+}
+
+/* "Shop Now" button inside a card */
+#Products .btn {
+    margin: 0 1.25rem 1.25rem;
+    align-self: flex-start;   /* button keeps its own width, not full width */
+}
+
+
+/* =========================================================
+   7. ABOUT SECTION (#About)
+   ========================================================= */
+#About {
+    background: var(--bg-soft);
+    text-align: center;
+    padding: 4rem 5%;
+}
+
+#About h3 {
+    font-size: 2rem;
+    color: var(--navy);
+    margin-bottom: 1rem;
+}
+
+#About p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 1.1rem;
+}
+
+
+/* =========================================================
+   8. CONTACT SECTION & FORM (#Contact)
+   ========================================================= */
+#Contact {
+    padding: 4rem 5%;
+}
+
+/* The article is the white "form card" */
+#Contact article {
+    max-width: 650px;
+    margin: 0 auto;
+    background: var(--white);
+    padding: 2rem 1.5rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+#Contact h3 {
+    font-size: 2rem;
+    color: var(--navy);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+fieldset {
+    border: 1px solid #dde3ea;
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+legend {
+    font-weight: 700;
+    color: var(--navy);
+    padding: 0 0.5rem;
+}
+
+#Contact form p {
+    margin-bottom: 1rem;
+}
+
+/* display: block puts each label on its own line above its input */
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    font-size: 0.95rem;
+}
+
+input,
+textarea {
+    width: 100%;              /* full width of the form */
+    padding: 0.7rem;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font: inherit;            /* use the page font, not the browser default */
+}
+
+/* Highlight the field you're typing in */
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--sun);
+    box-shadow: 0 0 0 3px rgba(245, 166, 35, 0.25);
+}
+
+/* Submit button full width on mobile */
+#Contact button {
+    width: 100%;
+}
+
+
+/* =========================================================
+   9. FOOTER
+   ========================================================= */
+footer {
+    background: var(--navy);
+    color: #c9d6e3;
+    padding: 1.5rem 5%;
+
+    /* mobile: everything stacked and centred */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    text-align: center;
+}
+
+footer ul {
+    display: flex;
+    gap: 1.5rem;
+}
+
+footer a:hover {
+    color: var(--sun);
+}
+
+
+/* =========================================================
+   10. MEDIA QUERIES
+   ========================================================= */
+
+/* ---------- TABLET: screens 600px and wider ---------- */
+@media (min-width: 600px) {
+
+    /* 2 product cards per row */
+    #Products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Submit button back to its normal width */
+    #Contact button {
+        width: auto;
+    }
+
+    /* Footer: copyright left, links right */
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+/* ---------- DESKTOP: screens 992px and wider ---------- */
+@media (min-width: 992px) {
+
+    /* Header: logo left, menu right, in one row */
+    .site-header {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .site-header nav ul {
+        gap: 2rem;
+    }
+
+    /* Bigger hero */
+    #Home {
+        padding: 7rem 5%;
+    }
+
+    /* 3 product cards per row (6 products = 2 neat rows) */
+    #Products {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #Contact article {
+        padding: 2.5rem;
+    }
+}
