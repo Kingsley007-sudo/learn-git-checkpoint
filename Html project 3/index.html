@@ -1,189 +1,478 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+      integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
+      crossorigin="anonymous"
+    />
     <title>Travel Agency</title>
-</head>
+  </head>
 
-<body>
-
+  <body>
     <header>
-        <a href="#">Travell and Tours</a>
-        <nav aria-label="Main Navigation">
-            <ul>
-                <li><a href="#Home">Home</a></li>
-                <li><a href="#Destinations">Destinations</a></li>
-                <li><a href="#Packages">Packages</a></li>
-                <li><a href="#About">About Us</a></li>
-                <li><a href="#Contact">Contact Us</a></li>
+      <!-- Use navbar-expand-lg so the hamburger appears below 992px -->
+      <nav
+        aria-label="Main Navigation"
+        class="navbar navbar-expand-lg navbar-dark bg-dark"
+      >
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Travel and Tours</a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <!-- Links stay on the left (me-auto in BS5) -->
+            <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#Destinations">Destinations</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#Packages">Packages</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#About">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#Contact">Contact Us</a>
+              </li>
             </ul>
-        </nav>
+
+            <!-- Search bar pushed to the right -->
+            <form class="d-flex" role="search" action="/search" method="get">
+              <label for="nav-destination" class="d-none">Destination</label>
+              <input
+                class="form-control me-2"
+                type="search"
+                id="nav-destination"
+                name="destination"
+                placeholder="Where to?"
+                aria-label="Where to?"
+                required
+              />
+              <button class="btn btn-outline-light text-nowrap" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
     </header>
 
     <main>
-        <!-- Hero & Booking Search -->
-        <section aria-labelledby="hero-heading">
-            <h1 id="hero-heading">Find Your Next Adventure</h1>
-            <form action="/search" method="get">
-                <label for="destination">Where to?</label>
-                <input type="text" id="destination" name="destination" required>
-                <button type="submit">Search Trips</button>
-            </form>
-        </section>
+      <!-- Hero section -->
+      <section id="Home" class="w-100 py-5" style="background-color: #e8f4f8">
+        <div class="container py-4">
+          <div class="row align-items-center">
+            <!-- Left Column: Text & Button -->
+            <div class="col-lg-6 text-center text-lg-left mb-4 mb-lg-0">
+              <article>
+                <h1 class="display-4 font-weight-bold text-dark mb-3">
+                  Explore the World with Us
+                </h1>
+                <p class="lead text-secondary mb-4">
+                  Travel with us, experience the world, discover new cultures,
+                  enjoy every moment, meet new people and make friends.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-lg px-4 py-2 shadow-sm"
+                >
+                  Explore Destinations
+                </button>
+              </article>
+            </div>
 
-        <section id="Home">
-            <article>
-                <h1>Explore the World with Us</h1>
-                <figure>
-                    <img src=".\image\travel_the_world.jpeg" alt="Travel the world">
-                    <figcaption>
-                        <p>Travel with us, experience the world, discover new cultures, enjoy every moment, meet new
-                            people and
-                            make friends</p>
-                    </figcaption>
-                </figure>
-                <button type="button">Explore Destinations</button>
+            <!-- Right Column: Illustration -->
+            <div class="col-lg-6 text-center">
+              <img
+                src="./image/travel_the_world.jpeg"
+                alt="Travel the world"
+                class="img-fluid rounded shadow-sm"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Destinations Section -->
+      <section
+        id="Destinations"
+        class="container my-5"
+        style="padding: 2rem; border: 2px solid #ffff; border-radius: 0.5rem"
+      >
+        <h2 class="mb-4">Destinations</h2>
+
+        <div
+          class="row row-cols-1 row-cols-md-3 g-4"
+          style="padding: 2rem; border: 4px solid #ffff; border-radius: 1rem"
+        >
+          <!-- Paris Card -->
+          <div class="col">
+            <article class="card h-100 shadow-sm">
+              <figure class="mb-0">
+                <img
+                  src="./image/eiffel_tower.png"
+                  class="card-img-top object-fit-cover"
+                  style="height: 220px"
+                  alt="Eiffel Tower"
+                />
+                <figcaption class="card-header bg-transparent border-0 pb-0">
+                  <h5 class="card-title mb-0">Paris, France</h5>
+                </figcaption>
+              </figure>
+              <div class="card-body">
+                <p class="card-text">
+                  Paris, France's capital, is a major European city and a global
+                  center for art, fashion, gastronomy and culture. Its
+                  19th-century cityscape is crisscrossed by wide boulevards and
+                  the River Seine.
+                </p>
+              </div>
             </article>
-        </section>
+          </div>
 
-        <section id="Destinations">
-            <h2>Destinations</h2>
-            <article>
-                <figure>
-                    <img src=".\image\eiffel_tower.png" alt="Eiffel Tower">
-                    <figcaption><span>Paris, France</span></figcaption>
-                </figure>
-
-                <p>Paris, France's capital, is a major European city and a global center for art, fashion,
-                    gastronomy and culture. Its 19th-century cityscape is crisscrossed by wide boulevards and
-                    the River Seine</p>
+          <!-- Dubai Card -->
+          <div class="col">
+            <article class="card h-100 shadow-sm">
+              <figure class="mb-0">
+                <img
+                  src="./image/burj_khalifa.png"
+                  class="card-img-top object-fit-cover"
+                  style="height: 220px"
+                  alt="Burj Khalifa"
+                />
+                <figcaption class="card-header bg-transparent border-0 pb-0">
+                  <h5 class="card-title mb-0">Dubai, UAE</h5>
+                </figcaption>
+              </figure>
+              <div class="card-body">
+                <p class="card-text">
+                  Dubai is a city and emirate in the United Arab Emirates known
+                  for luxury shopping, ultramodern architecture and a lively
+                  nightlife scene. Burj Khalifa, an 830m-tall tower, dominates
+                  the skyscraper-filled skyline.
+                </p>
+              </div>
             </article>
+          </div>
 
-            <article>
-                <figure>
-                    <img src=".\image\burj_khalifa.png" alt="Burj Khalifa">
-                    <figcaption><span>Dubai, UAE</span></figcaption>
-                </figure>
-                <p>Dubai is a city and emirate in the United Arab Emirates known for luxury shopping,
-                    ultramodern architecture and a lively nightlife scene. Burj Khalifa, an 830m-tall tower,
-                    dominates the skyscraper-filled skyline.</p>
+          <!-- Cape Town Card -->
+          <div class="col">
+            <article class="card h-100 shadow-sm">
+              <figure class="mb-0">
+                <img
+                  src="./image/cape_town.png"
+                  class="card-img-top object-fit-cover"
+                  style="height: 220px"
+                  alt="Cape Town"
+                />
+                <figcaption class="card-header bg-transparent border-0 pb-0">
+                  <h5 class="card-title mb-0">Cape Town, South Africa</h5>
+                </figcaption>
+              </figure>
+              <div class="card-body">
+                <p class="card-text">
+                  Cape Town is a port city on South Africa's southwest coast, on
+                  a peninsula beneath the imposing Table Mountain.
+                </p>
+              </div>
             </article>
+          </div>
+        </div>
+      </section>
 
-            <article>
-                <figure>
-                    <img src=".\image\cape_town.png" alt="Cape Town"><br>
-                    <figcaption><span>Cape Town, South Africa</span></figcaption>
-                </figure>
-                <p>Cape Town is a port city on South Africa's southwest coast, on a peninsula beneath the
-                    imposing Table Mountain.</p>
-            </article>
+      <!-- About section -->
+      <section id="About" class="py-5" style="background-color: #f0f6fa">
+        <div class="container py-4">
+          <div class="row align-items-center">
+            <!-- Left Column: Main Story -->
+            <div class="col-lg-7 mb-4 mb-lg-0 pr-lg-5">
+              <article>
+                <span
+                  class="text-uppercase text-primary font-weight-bold small"
+                >
+                  Who We Are
+                </span>
+                <h2 class="display-4 font-weight-bold text-dark mt-1 mb-4">
+                  About Us
+                </h2>
+                <p class="lead text-dark mb-3">
+                  <strong>At Travell and Tours</strong>, we believe that the
+                  best journeys are the ones designed around you.
+                </p>
+                <p class="text-secondary mb-3">
+                  Whether you are dreaming of a relaxing coastal escape, a
+                  cultural city break, or a once-in-a-lifetime adventure, our
+                  mission is to turn your travel ideas into seamless,
+                  unforgettable experiences.
+                </p>
+                <p class="text-secondary mb-0">
+                  Planning a trip should be exciting, not overwhelming. From
+                  finding the right flights and hand-picked accommodations to
+                  curating local tours and handling every last logistical
+                  detail, our team takes the stress out of travel planning.
+                </p>
+              </article>
+            </div>
 
-        </section>
+            <!-- Right Column: Value Highlights Card (White card pops against the tinted background) -->
+            <div class="col-lg-5">
+              <div class="card border-0 shadow-sm bg-white p-4">
+                <div class="card-body">
+                  <h4 class="font-weight-bold text-dark mb-4">
+                    Why Travel With Us?
+                  </h4>
 
-        <section id="Packages">
-            <h2>Travel Packages</h2>
-            <article>
-                <ul>
-                    <li>
-                        <h3>Weekend Getaway</h3>
-                        <p>Get away for with your friends or colleagues and a guided city tour.</p>
-                        <span>Price: 10,000</span>
-                    </li>
-                    <li>
-                        <h3>Family Vacation</h3>
-                        <p>Thinking about why to spend time with your family ? thinkless, we have a family package with
-                            kids
-                            activities, tour guides and evening events.</p>
-                        <span>Price: 10,000</span>
-                    </li>
-                    <li>
-                        <h3>Adventure Package</h3>
-                        <p>We also have exciting Adventures activities like hicking, horse riding, sky diving, skatting
-                            and
-                            many more.</p>
-                        <span>Price: 10,000</span>
-                    </li>
-                </ul>
-            </article>
+                  <div class="mb-3">
+                    <h6 class="font-weight-bold text-primary mb-1">
+                      Tailored Itineraries
+                    </h6>
+                    <p class="text-muted small mb-0">
+                      Crafted around your personal interests, timeline, and
+                      budget.
+                    </p>
+                  </div>
 
-        </section>
+                  <div class="mb-3">
+                    <h6 class="font-weight-bold text-primary mb-1">
+                      Insider Knowledge
+                    </h6>
+                    <p class="text-muted small mb-0">
+                      Hand-picked accommodations and curated local tours.
+                    </p>
+                  </div>
 
-        <section id="About">
-            <article>
-                <h3>About Us</h3>
-                <p><b>At Travell and Tours</b>, we believe that the best journeys are the ones designed around you.
-                    Whether you
-                    are dreaming of a relaxing coastal escape, a cultural city break, or a once-in-a-lifetime adventure,
-                    our mission is to turn your travel ideas into seamless, unforgettable experiences.
-                    Planning a trip should be exciting, not overwhelming. From finding the right flights and hand-picked
-                    accommodations to curating local tours and handling every last logistical detail, our team takes the
-                    stress out of travel planning. We combine insider knowledge, trusted global partnerships, and a
-                    passion for exploration to craft itineraries tailored to your interests, timeline, and budget.</p>
-            </article>
-        </section>
+                  <div>
+                    <h6 class="font-weight-bold text-primary mb-1">
+                      Trusted Partnerships
+                    </h6>
+                    <p class="text-muted small mb-0">
+                      Global connections that handle flights and logistics
+                      stress-free.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <section id="Contact">
+      <!-- Contact section -->
+      <section id="Contact" class="py-5 bg-white">
+        <div class="container py-4">
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <!-- Section Heading -->
+              <div class="text-center mb-4">
+                <span
+                  class="text-uppercase text-primary font-weight-bold small"
+                >
+                  Get In Touch
+                </span>
+                <h2 class="display-4 font-weight-bold text-dark mt-1">
+                  Contact Us
+                </h2>
+                <p class="text-muted">
+                  Tell us where you'd like to go and our travel specialists will
+                  craft your itinerary.
+                </p>
+              </div>
 
-            <article>
-                <h3>Contact</h3>
+              <!-- Form Card -->
+              <div class="card border-0 shadow-sm bg-light p-4 p-md-5">
                 <form action="#" method="post">
-                    <fieldset>
-                        <legend>Your Details</legend>
-                        <p>
-                            <label>Full name:</label>
-                            <input type="text" name="fullname" />
-                        </p>
+                  <!-- Fieldset 1: Your Details -->
+                  <fieldset class="mb-4">
+                    <legend
+                      class="h5 font-weight-bold text-dark border-bottom pb-2 mb-3"
+                    >
+                      Your Details
+                    </legend>
 
-                        <p>
-                            <label>Email Address:</label>
-                            <input type="email" name="email" />
-                        </p>
+                    <div class="form-row">
+                      <div class="form-group col-md-6">
+                        <label
+                          for="fullname"
+                          class="font-weight-semibold text-dark"
+                        >
+                          Full Name
+                        </label>
+                        <input
+                          type="text"
+                          id="fullname"
+                          name="fullname"
+                          class="form-control form-control-lg"
+                          placeholder="Jane Doe"
+                          required
+                        />
+                      </div>
 
-                        <p>
-                            <label>Destination of Interest:</label>
-                            <input type="text" name="destination" />
-                        </p>
-                    </fieldset>
+                      <div class="form-group col-md-6">
+                        <label
+                          for="email"
+                          class="font-weight-semibold text-dark"
+                        >
+                          Email Address
+                        </label>
+                        <input
+                          type="email"
+                          id="email"
+                          name="email"
+                          class="form-control form-control-lg"
+                          placeholder="jane@example.com"
+                          required
+                        />
+                      </div>
+                    </div>
 
-                    <fieldset>
-                        <legend>Your Message</legend>
+                    <div class="form-group mb-0">
+                      <label
+                        for="destination"
+                        class="font-weight-semibold text-dark"
+                      >
+                        Destination of Interest
+                      </label>
+                      <input
+                        type="text"
+                        id="destination"
+                        name="destination"
+                        class="form-control form-control-lg"
+                        placeholder="e.g., Bali, Swiss Alps, Tokyo"
+                      />
+                    </div>
+                  </fieldset>
 
-                        <p>
-                            <label>Message:</label>
-                            <textarea name="message" rows="5" cols="40"></textarea>
-                        </p>
-                    </fieldset>
-                    <!-- This button will submit the form, causing the page to redirect -->
-                    <button type="submit">Submit</button>
+                  <!-- Fieldset 2: Your Message -->
+                  <fieldset class="mb-4">
+                    <legend
+                      class="h5 font-weight-bold text-dark border-bottom pb-2 mb-3"
+                    >
+                      Your Message
+                    </legend>
+
+                    <div class="form-group mb-0">
+                      <label
+                        for="message"
+                        class="font-weight-semibold text-dark"
+                      >
+                        Message
+                      </label>
+                      <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        class="form-control form-control-lg"
+                        placeholder="Share your travel dates, group size, or any special requests..."
+                        required
+                      ></textarea>
+                    </div>
+                  </fieldset>
+
+                  <!-- Submit Button -->
+                  <button
+                    type="submit"
+                    class="btn btn-primary btn-lg btn-block font-weight-bold py-3 shadow-sm"
+                  >
+                    Send Inquiry
+                  </button>
                 </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-            </article>
-        </section>
-
-        <!-- Sidebar / Promotional Info -->
-        <aside>
-            <h3>Travel Tip</h3>
-            <p>Book 90 days in advance to save up to 15% on European rail passes.</p>
-        </aside>
-
+      <!-- Sidebar / Promotional Info -->
+      <aside
+        class="card border-0 shadow-sm mb-4"
+        style="
+          background-color: #e8f4f8;
+          border-left: 5px solid #007bff !important;
+        "
+      >
+        <div class="card-body p-4">
+          <div class="d-flex align-items-center mb-2">
+            <span class="badge badge-primary text-uppercase px-2 py-1 mr-2">
+              Pro Tip
+            </span>
+            <h5 class="card-title font-weight-bold text-dark mb-0">
+              Travel Tip
+            </h5>
+          </div>
+          <p class="card-text text-secondary mb-3">
+            Book <strong>90 days in advance</strong> to save up to
+            <strong>15%</strong> on European rail passes.
+          </p>
+          <a
+            href="#Packages"
+            class="btn btn-outline-primary btn-sm font-weight-semibold"
+          >
+            View Rail Packages &rarr;
+          </a>
+        </div>
+      </aside>
     </main>
 
+    <!-- Footer -->
+    <footer class="py-4 text-white" style="background-color: #0f172a">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Left: Copyright -->
+          <div class="col-md-6 text-center text-md-left mb-3 mb-md-0">
+            <p class="mb-0 text-light small" style="opacity: 0.85">
+              &copy; 2026 <strong>Travell and Tours</strong>. All rights
+              reserved.
+            </p>
+          </div>
 
-
-    <footer>
-        <p>&copy; 2026 Travell and Tours. All rights reserved.</p>
-        <nav aria-label="Footer navigation">
-            <ul>
-                <li><a href="#Home">Back to top</a></li>
-                <li><a href="#Destinations">Destinations</a></li>
-                <li><a href="#Packages">Packages</a></li>
-            </ul>
-        </nav>
+          <!-- Right: Footer Navigation -->
+          <div class="col-md-6 text-center text-md-right">
+            <nav aria-label="Footer navigation">
+              <ul class="list-inline mb-0">
+                <li class="list-inline-item mr-4">
+                  <a href="#Home" class="text-light small text-decoration-none">
+                    Back to top &uarr;
+                  </a>
+                </li>
+                <li class="list-inline-item mr-4">
+                  <a
+                    href="#Destinations"
+                    class="text-light small text-decoration-none"
+                  >
+                    Destinations
+                  </a>
+                </li>
+                <li class="list-inline-item">
+                  <a
+                    href="#Packages"
+                    class="text-light small text-decoration-none"
+                  >
+                    Packages
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
     </footer>
-
-</body>
-
+  </body>
 </html>

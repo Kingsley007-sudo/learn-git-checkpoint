@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+    <title>Calculator Program in JavaScript</title>
+  </head>
+  <body>
+    <!-- This single wrapper div stops hidden flexbox CSS from putting them side-by-side -->
+
+    <header>
+      <h1>Calculator Program in JavaScript</h1>
+    </header>
+
+    <main>
+      <table>
+        <!-- Display Screen -->
+        <tr>
+          <td colspan="4"><input type="text" id="display" readonly /></td>
+        </tr>
+
+        <!-- Row 1: 1, 2, 3, + -->
+        <tr>
+          <td><button onclick="appendValue('1')">1</button></td>
+          <td><button onclick="appendValue('2')">2</button></td>
+          <td><button onclick="appendValue('3')">3</button></td>
+          <td><button onclick="appendValue('+')">+</button></td>
+        </tr>
+
+        <!-- Row 2: 4, 5, 6, - -->
+        <tr>
+          <td><button onclick="appendValue('4')">4</button></td>
+          <td><button onclick="appendValue('5')">5</button></td>
+          <td><button onclick="appendValue('6')">6</button></td>
+          <td><button onclick="appendValue('-')">-</button></td>
+        </tr>
+
+        <!-- Row 3: 7, 8, 9, * -->
+        <tr>
+          <td><button onclick="appendValue('7')">7</button></td>
+          <td><button onclick="appendValue('8')">8</button></td>
+          <td><button onclick="appendValue('9')">9</button></td>
+          <td><button onclick="appendValue('*')">*</button></td>
+        </tr>
+
+        <!-- Row 4: /, 0, ., = -->
+        <tr>
+          <td><button onclick="appendValue('/')">/</button></td>
+          <td><button onclick="appendValue('0')">0</button></td>
+          <td><button onclick="appendValue('.')">.</button></td>
+          <td><button onclick="calculate()">=</button></td>
+        </tr>
+
+        <!-- Row 5: Clear All -->
+        <tr>
+          <td colspan="4">
+            <button onclick="clearDisplay()">Clear All</button>
+          </td>
+        </tr>
+      </table>
+    </main>
+  </body>
+</html>
