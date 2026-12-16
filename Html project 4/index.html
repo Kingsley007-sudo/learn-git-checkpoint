@@ -1,161 +1,411 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Solar Star | Solar Energy Products</title>
-</head>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
 
-<body>
-
+  <body class="bg-slate-50">
     <!-- Site Header -->
-    <header class="site-header">
-        <a href="#Home" class="logo">Solar Star</a>
+    <header
+      class="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-sm border-b border-slate-200"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between"
+      >
+        <!-- Logo -->
+        <a
+          href="#Home"
+          class="flex items-center gap-2 text-2xl font-bold tracking-tight text-slate-900 hover:text-amber-500 transition-colors"
+        >
+          <span class="text-amber-500">☀</span> Solar Star
+        </a>
+
+        <!-- Navigation -->
         <nav>
-            <ul>
-                <li><a href="#Home">Home</a></li>
-                <li><a href="#Products">Products</a></li>
-                <li><a href="#About">About</a></li>
-                <li><a href="#Contact">Contact</a></li>
-            </ul>
+          <ul
+            class="flex items-center gap-6 sm:gap-8 text-sm font-medium text-slate-600"
+          >
+            <li>
+              <a href="#Home" class="hover:text-amber-600 transition-colors"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a href="#Products" class="hover:text-amber-600 transition-colors"
+                >Products</a
+              >
+            </li>
+            <li>
+              <a href="#About" class="hover:text-amber-600 transition-colors"
+                >About</a
+              >
+            </li>
+            <li>
+              <a
+                href="#Contact"
+                class="px-4 py-2 rounded-full bg-amber-500 text-white hover:bg-amber-600 transition-colors shadow-sm"
+              >
+                Contact
+              </a>
+            </li>
+          </ul>
         </nav>
+      </div>
     </header>
 
     <!-- Main Document Body -->
     <main>
+      <!-- Hero -->
+      <section
+        id="Home"
+        class="bg-slate-50 py-24 px-6 text-center border-b border-slate-200"
+      >
+        <h1
+          class="max-w-3xl mx-auto text-4xl sm:text-6xl font-extrabold tracking-tight text-slate-900"
+        >
+          Electrify your home.
+        </h1>
+        <p
+          class="max-w-2xl mx-auto mt-6 text-lg text-slate-600 leading-relaxed"
+        >
+          Minimalist design meets durable materials. Explore our curated
+          collection of solar products for your home and business.
+        </p>
+        <a
+          href="#Products"
+          class="inline-block mt-8 px-8 py-3.5 rounded-full bg-amber-500 text-white font-semibold shadow-sm hover:bg-amber-600 transition-colors"
+        >
+          View Products
+        </a>
+      </section>
 
-        <!-- Hero -->
-        <section id="Home">
-            <h1>Electrify your home.</h1>
-            <p>Minimalist design meets durable materials. Explore our curated collection of solar products for your
-                home and business.</p>
-            <a href="#Products" class="btn">View Products</a>
-        </section>
+      <!-- Product Catalog Section -->
+      <section id="Products" class="bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+          <header class="text-center mb-12">
+            <h2
+              class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
+            >
+              Featured Products
+            </h2>
+          </header>
 
-        <!-- Product Catalog Section -->
-        <section id="Products">
-            <header>
-                <h2>Featured Products</h2>
-            </header>
-
-            <article>
-                <figure>
-                    <img src="image/solar_panel.png" alt="Solar Panel">
-                    <figcaption><span>Solar Panel</span></figcaption>
+          <!-- Responsive 3-column grid -->
+          <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            <!-- Card 1 -->
+            <article
+              class="flex flex-col justify-between bg-white rounded-xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition"
+            >
+              <div>
+                <figure class="mb-4">
+                  <img
+                    src="image/solar_panel.png"
+                    alt="Solar Panel"
+                    class="w-full h-48 object-contain rounded-lg bg-slate-100 p-4"
+                  />
+                  <figcaption class="mt-4 text-xl font-semibold text-slate-900">
+                    <span>Solar Panel</span>
+                  </figcaption>
                 </figure>
-                <p>This is a solar panel made in Germany, built to last.</p>
-                <a href="#Contact" class="btn">Shop Now</a>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                  This is a solar panel made in Germany, built to last.
+                </p>
+              </div>
+              <a
+                href="#Contact"
+                class="mt-6 inline-block text-center rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-700 transition"
+              >
+                Shop Now
+              </a>
             </article>
 
-            <article>
-                <figure>
-                    <img src="image/battery.png" alt="Solar Lithium Battery">
-                    <figcaption><span>Solar Lithium Battery</span></figcaption>
+            <!-- Card 2 -->
+            <article
+              class="flex flex-col justify-between bg-white rounded-xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition"
+            >
+              <div>
+                <figure class="mb-4">
+                  <img
+                    src="image/battery.png"
+                    alt="Solar Lithium Battery"
+                    class="w-full h-48 object-contain rounded-lg bg-slate-100 p-4"
+                  />
+                  <figcaption class="mt-4 text-xl font-semibold text-slate-900">
+                    <span>Solar Lithium Battery</span>
+                  </figcaption>
                 </figure>
-                <p>This is a solar lithium battery made in Germany, built to last.</p>
-                <a href="#Contact" class="btn">Shop Now</a>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                  This is a solar lithium battery made in Germany, built to
+                  last.
+                </p>
+              </div>
+              <a
+                href="#Contact"
+                class="mt-6 inline-block text-center rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-700 transition"
+              >
+                Shop Now
+              </a>
             </article>
 
-            <article>
-                <figure>
-                    <img src="image/inverter.png" alt="Inverter">
-                    <figcaption><span>Solar Inverter</span></figcaption>
+            <!-- Card 3 -->
+            <article
+              class="flex flex-col justify-between bg-white rounded-xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition"
+            >
+              <div>
+                <figure class="mb-4">
+                  <img
+                    src="image/inverter.png"
+                    alt="Inverter"
+                    class="w-full h-48 object-contain rounded-lg bg-slate-100 p-4"
+                  />
+                  <figcaption class="mt-4 text-xl font-semibold text-slate-900">
+                    <span>Solar Inverter</span>
+                  </figcaption>
                 </figure>
-                <p>This inverter is built in China by a very reputable manufacturer with years of experience.</p>
-                <a href="#Contact" class="btn">Shop Now</a>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                  This inverter is built in China by a very reputable
+                  manufacturer with years of experience.
+                </p>
+              </div>
+              <a
+                href="#Contact"
+                class="mt-6 inline-block text-center rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-700 transition"
+              >
+                Shop Now
+              </a>
             </article>
 
-            <article>
-                <figure>
-                    <img src="image/charge_controller.png" alt="Charge controller">
-                    <figcaption><span>Charge Controller</span></figcaption>
+            <!-- Card 4 -->
+            <article
+              class="flex flex-col justify-between bg-white rounded-xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition"
+            >
+              <div>
+                <figure class="mb-4">
+                  <img
+                    src="image/charge_controller.png"
+                    alt="Charge controller"
+                    class="w-full h-48 object-contain rounded-lg bg-slate-100 p-4"
+                  />
+                  <figcaption class="mt-4 text-xl font-semibold text-slate-900">
+                    <span>Charge Controller</span>
+                  </figcaption>
                 </figure>
-                <p>Charge controller built to last.</p>
-                <a href="#Contact" class="btn">Shop Now</a>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                  Charge controller built to last.
+                </p>
+              </div>
+              <a
+                href="#Contact"
+                class="mt-6 inline-block text-center rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-700 transition"
+              >
+                Shop Now
+              </a>
             </article>
 
-            <article>
-                <figure>
-                    <img src="image/mounting_racking.png" alt="Mounting racking">
-                    <figcaption><span>Mounting Racking</span></figcaption>
+            <!-- Card 5 -->
+            <article
+              class="flex flex-col justify-between bg-white rounded-xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition"
+            >
+              <div>
+                <figure class="mb-4">
+                  <img
+                    src="image/mounting_racking.png"
+                    alt="Mounting racking"
+                    class="w-full h-48 object-contain rounded-lg bg-slate-100 p-4"
+                  />
+                  <figcaption class="mt-4 text-xl font-semibold text-slate-900">
+                    <span>Mounting Racking</span>
+                  </figcaption>
                 </figure>
-                <p>For mounting solar panels.</p>
-                <a href="#Contact" class="btn">Shop Now</a>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                  For mounting solar panels.
+                </p>
+              </div>
+              <a
+                href="#Contact"
+                class="mt-6 inline-block text-center rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-700 transition"
+              >
+                Shop Now
+              </a>
             </article>
 
-            <article>
-                <figure>
-                    <img src="image/wiring.png" alt="Wiring">
-                    <figcaption><span>Wiring</span></figcaption>
+            <!-- Card 6 -->
+            <article
+              class="flex flex-col justify-between bg-white rounded-xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition"
+            >
+              <div>
+                <figure class="mb-4">
+                  <img
+                    src="image/wiring.png"
+                    alt="Wiring"
+                    class="w-full h-48 object-contain rounded-lg bg-slate-100 p-4"
+                  />
+                  <figcaption class="mt-4 text-xl font-semibold text-slate-900">
+                    <span>Wiring</span>
+                  </figcaption>
                 </figure>
-                <p>Wires for connecting the solar system, produced by the best wire manufacturers in Nigeria.</p>
-                <a href="#Contact" class="btn">Shop Now</a>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                  Wires for connecting the solar system, produced by the best
+                  wire manufacturers in Nigeria.
+                </p>
+              </div>
+              <a
+                href="#Contact"
+                class="mt-6 inline-block text-center rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-700 transition"
+              >
+                Shop Now
+              </a>
             </article>
+          </div>
+        </div>
+      </section>
 
-        </section>
+      <!-- Contact Section -->
+      <section id="Contact" class="bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
+        <article
+          class="max-w-2xl mx-auto bg-white rounded-xl border border-slate-200 p-8 shadow-sm"
+        >
+          <h3
+            class="text-3xl font-bold tracking-tight text-slate-900 mb-6 text-center"
+          >
+            Contact
+          </h3>
 
-        <!-- About Section -->
-        <section id="About">
-            <h3>About us</h3>
-            <article>
-                <p>We are a top online solar distributor, wholesaler and retailer. We also install for our clients.</p>
-            </article>
-        </section>
+          <form action="#" method="post" class="space-y-6">
+            <fieldset class="space-y-4">
+              <legend
+                class="text-lg font-semibold text-slate-800 border-b border-slate-200 pb-2 w-full"
+              >
+                Your Details
+              </legend>
 
-        <!-- Contact Section -->
-        <section id="Contact">
-            <article>
-                <h3>Contact</h3>
-                <form action="#" method="post">
-                    <fieldset>
-                        <legend>Your Details</legend>
-                        <!-- "for" on the label matches the input's "id":
-                             clicking the label now focuses the input -->
-                        <p>
-                            <label for="fullname">Full name:</label>
-                            <input type="text" id="fullname" name="fullname" />
-                        </p>
+              <div>
+                <label
+                  for="fullname"
+                  class="block text-sm font-medium text-slate-700 mb-1"
+                >
+                  Full name:
+                </label>
+                <input
+                  type="text"
+                  id="fullname"
+                  name="fullname"
+                  class="w-full rounded-lg border border-slate-300 bg-slate-50 px-4 py-2.5 text-slate-900 focus:border-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-slate-900/20 transition"
+                />
+              </div>
 
-                        <p>
-                            <label for="email">Email Address:</label>
-                            <input type="email" id="email" name="email" />
-                        </p>
+              <div>
+                <label
+                  for="email"
+                  class="block text-sm font-medium text-slate-700 mb-1"
+                >
+                  Email Address:
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="w-full rounded-lg border border-slate-300 bg-slate-50 px-4 py-2.5 text-slate-900 focus:border-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-slate-900/20 transition"
+                />
+              </div>
 
-                        <p>
-                            <label for="destination">Destination of Interest:</label>
-                            <input type="text" id="destination" name="destination" />
-                        </p>
-                    </fieldset>
+              <div>
+                <label
+                  for="destination"
+                  class="block text-sm font-medium text-slate-700 mb-1"
+                >
+                  Destination of Interest:
+                </label>
+                <input
+                  type="text"
+                  id="destination"
+                  name="destination"
+                  class="w-full rounded-lg border border-slate-300 bg-slate-50 px-4 py-2.5 text-slate-900 focus:border-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-slate-900/20 transition"
+                />
+              </div>
+            </fieldset>
 
-                    <fieldset>
-                        <legend>Your Message</legend>
-                        <p>
-                            <label for="message">Message:</label>
-                            <textarea id="message" name="message" rows="5" cols="40"></textarea>
-                        </p>
-                    </fieldset>
-                    <!-- This button will submit the form, causing the page to redirect -->
-                    <button type="submit" class="btn">Submit</button>
-                </form>
-            </article>
-        </section>
+            <fieldset class="space-y-4">
+              <legend
+                class="text-lg font-semibold text-slate-800 border-b border-slate-200 pb-2 w-full"
+              >
+                Your Message
+              </legend>
 
+              <div>
+                <label
+                  for="message"
+                  class="block text-sm font-medium text-slate-700 mb-1"
+                >
+                  Message:
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  class="w-full rounded-lg border border-slate-300 bg-slate-50 px-4 py-2.5 text-slate-900 focus:border-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-slate-900/20 transition"
+                ></textarea>
+              </div>
+            </fieldset>
+
+            <button
+              type="submit"
+              class="w-full rounded-lg bg-slate-900 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-slate-900 focus:ring-offset-2 transition cursor-pointer"
+            >
+              Submit
+            </button>
+          </form>
+        </article>
+      </section>
+
+      <!-- About Section -->
+      <section
+        id="About"
+        class="bg-slate-900 text-white py-16 px-4 sm:px-6 lg:px-8"
+      >
+        <div class="max-w-3xl mx-auto text-center">
+          <h3 class="text-3xl font-bold tracking-tight mb-4">About us</h3>
+          <article>
+            <p class="text-lg text-slate-300 leading-relaxed">
+              We are a top online solar distributor, wholesaler and retailer. We
+              also install for our clients.
+            </p>
+          </article>
+        </div>
+      </section>
     </main>
 
-    <footer>
-        <p class="copyright">
-            <small>&copy; <time datetime="2026">2026</time> Solar Star. All rights reserved.</small>
+    <footer
+      class="bg-slate-950 text-slate-400 border-t border-slate-800 py-10 px-4 sm:px-6 lg:px-8"
+    >
+      <div
+        class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4"
+      >
+        <p class="copyright text-sm">
+          <small class="text-sm">
+            &copy; <time datetime="2026">2026</time>
+            <span class="text-white font-semibold">Solar Star</span>. All rights
+            reserved.
+          </small>
         </p>
         <nav aria-label="Footer navigation">
-            <ul>
-                <li><a href="#Home">Back to top</a></li>
-                <li><a href="#Products">Products</a></li>
-            </ul>
+          <ul class="flex items-center gap-6 text-sm font-medium">
+            <li>
+              <a href="#Home" class="hover:text-white transition"
+                >Back to top</a
+              >
+            </li>
+            <li>
+              <a href="#Products" class="hover:text-white transition"
+                >Products</a
+              >
+            </li>
+          </ul>
         </nav>
+      </div>
     </footer>
-
-</body>
-
+  </body>
 </html>
